@@ -1,0 +1,13 @@
+[
+  {
+    "amount": 12.5,
+    "description": "groceries",
+    "date": "2026-06-12"
+  },
+  {
+    "amount": 3000.0,
+    "description": "bus",
+    "date": "2010-06-12",
+    "category": "We"
+  }
+]
